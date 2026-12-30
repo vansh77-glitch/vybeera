@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color:white;
+    font-family: Arial, sans-serif
+}
+
+/*NAvbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+
+    /* Glass effect */
+    background: rgba(10, 10, 10, 0.35);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+
+/*logo*/
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: white;
+}
+/*Navigation link */
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #aaaaaa;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: white;
+}
+
+/*right - side icons*/
+.nav-icons{
+    display:flex;
+    align-items: centre;
+    gap: 20px;
+}
+
+.sumry {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 7%;
+
+    background-image: url("https://i.pinimg.com/736x/20/ef/55/20ef55adfa716710942b5d7e349e2b3b.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sumry-content{
+    max-width: 750px;
+    margin-left: 70px;
+}
+.sumry-tag{
+    color: #c084fc;
+    font-size: 13px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+.sumry h1{
+    font-size: clamp(42px,6vw, 85px);
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 40px;
+}
+
+sumry-description{
+    color: #b5b5b5;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 50px;
+}
+.but-expo{
+    padding: 15px 35px;
+    background: #a855f7;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.but-expo:hover{
+    background: #c084fc;
+    transform: translate(-3px);
+    box-shadow: 0 8px 25px rgba(168,85,247,0.3);
+}
+
+/*Generation Section */
+.gen {
+    background: #050505;
+    padding: 65px 7% 90px;
+}
+.gen-heading{
+    text-align: center;
+    margin-bottom: 35px;
+}
+.gen-heading p {
+    color: #c084fc;
+    letter-spacing: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.gen-heading h2 {
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+/* Card */
+/* Grid container (alag class) */
+.gen-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    padding: 10px;
+}
+
+/* Individual card */
+.gen-card {
+    height: 320px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: transform 0.3s ease;
+}
+
+.gen-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 20%, rgba(0,0,0,0.75));
+}
+
+.gen-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Images */
+.old  { background-image: url("https://i.pinimg.com/736x/a8/b9/e9/a8b9e90e2ae8bf2b30f3d6e1b4a4eb75.jpg"); }
+.new  { background-image: url("https://i.pinimg.com/736x/b9/3a/13/b93a134f68928d9bb3fbedd9b4b71bbe.jpg"); }
+.genz { background-image: url("https://i.pinimg.com/736x/6e/7e/a0/6e7ea0687067298c3c6761610b723fba.jpg"); }
+
+.card-content {
+    position: relative;
+    z-index: 1;
+    max-width: 75%;
+}
+
+.card-content h3 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #dddddd;
+    font-size: 15px;
+}
+
+
+.card-arrow {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    z-index: 2;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    line-height: 1;
+    color: #fff;
+    border: 1.5px solid rgba(255,255,255,0.9);
+    border-radius: 50%;
+    background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(2px);
+}
+
+.music-divider {
+    background: #050505;
+    text-align: center;
+    padding: 45px 20px 20px;
+}
+
+.music-divider p {
+    color: #c084fc;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.music-divider h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.music-divider span {
+    color: #999;
+    font-size: 14px;
+}
+
+
+
