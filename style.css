@@ -61,7 +61,7 @@ body{
 /*right - side icons*/
 .nav-icons{
     display:flex;
-    align-items: centre;
+    align-items: center;
     gap: 20px;
 }
 
@@ -70,12 +70,26 @@ body{
     display: flex;
     align-items: center;
     padding: 80px 7%;
-
+    position: relative;
+    isolation: isolate;
     background-image: url("https://i.pinimg.com/736x/20/ef/55/20ef55adfa716710942b5d7e349e2b3b.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
+
+
+.sumry::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.9) 0%,
+        rgba(0,0,0,0.55) 50%,
+        rgba(0,0,0,0.15) 100%,);
+        z-index: -1;}
+
 
 .sumry-content{
     max-width: 750px;
@@ -93,15 +107,17 @@ body{
     line-height: 1.1;
     font-weight: 800;
     letter-spacing: -2px;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
+    text-transform: upper;
 }
 
-sumry-description{
+.sumry-description{
     color: #b5b5b5;
     font-size: 17px;
     line-height: 1.8;
     max-width: 500px;
     margin-bottom: 50px;
+    letter-spacing: 1px;
 }
 .but-expo{
     padding: 15px 35px;
@@ -117,7 +133,7 @@ sumry-description{
 }
 .but-expo:hover{
     background: #c084fc;
-    transform: translate(-3px);
+    transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(168,85,247,0.3);
 }
 
@@ -192,6 +208,8 @@ sumry-description{
 .card-content h3 {
     font-size: 27px;
     margin-bottom: 8px;
+    font-weight: 800;
+    color: #ffffff;
 }
 
 .card-content p {
@@ -242,5 +260,19 @@ sumry-description{
     font-size: 14px;
 }
 
+@media(max-width: 768px){
+    .gen-card{
+        grid-template-columns: 1fr;
+        height:250px}
+    .sumry-content{
+        margin-left: 0;
+    }
+    .navbar{
+        padding: 18px 5%;
+    }
+}
 
-
+.highlight{
+    color: #c084fc;
+    text-shadow: 0 0 25px rgba(192, 132, 252, 0.35);
+}
