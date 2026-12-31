@@ -15,9 +15,9 @@
                 VYBEERA
             </div>
             <nav>
-                <a href="#">Home</a>
-                <a href="#">Explore</a>
-                <a href="#">about</a>
+                <a href="#home">Home</a>
+                <a href="#explore">Explore</a>
+                <a href="#about">About</a>
             </nav>
             <div class="nav-icons">
                 <!-- search and menu icons-->
@@ -25,7 +25,7 @@
 
         </header>
           <main> 
-                <section class="sumry">
+                <section class="sumry" id="home">
                     <div class="sumry-content">
                         <p class="sumry-tag">MUSIC MULTIVERSE</p>
                         <h1>
@@ -50,42 +50,115 @@
 </div>
 
 
-<section class="gen">
+<section class="gen" id="explore">
     <div class="gen-heading">
         <p>CHOOSE TIME PORTAL</p>
         <h2>WHAT's YOUR VIBE</h2>
     </div>
 
     <div class="gen-card-container">
-        <!-- OLD GEN -->
-        <div class="gen-card old">
-            <div class="card-content">
-                <h3>OLD GEN</h3>
-                <p>CLASSICAL TIME"S</p>
-            </div>
-            <span class="card-arrow">→</span>
-        </div>
 
-        <!-- NEW GEN -->
-        <div class="gen-card new">
-            <div class="card-content">
-                <h3>NEW GEN</h3>
-                <p>2000s favourites</p>
-            </div>
-            <span class="card-arrow">→</span>
-        </div>
-
-        <!-- GEN Z -->
-        <div class="gen-card genz">
-            <div class="card-content">
-                <h3>GEN Z</h3>
-                <p>Today's sounds</p>
-            </div>
-            <span class="card-arrow">→</span>
-        </div>
+       <div class="gen-card old" data-generation="old">
+    <div class="card-content">
+        <h3>OLD GEN</h3>
+        <p>CLASSICAL TIMES</p>
     </div>
-</section>
-            </main>
-    </body>
-</html>
+    <span class="card-arrow">→</span>
+</div>
 
+<div class="gen-card new" data-generation="new">
+    <div class="card-content">
+        <h3>NEW GEN</h3>
+        <p>2000s Favourites</p>
+    </div>
+    <span class="card-arrow">→</span>
+</div>
+
+<div class="gen-card genz" data-generation="genz">
+    <div class="card-content">
+        <h3>GEN Z</h3>
+        <p>Today's Sounds</p>
+    </div>
+    <span class="card-arrow">→</span>
+</div>
+</div>
+</section>
+
+<audio id="audio-player"></audio>
+<!-- MUSIC PLAYER -->
+        <section class="music-player" id="player">
+
+            <div class="player-heading">
+
+                <p>NOW ENTERING YOUR VIBE</p>
+
+                <h2>YOUR MUSIC SPACE</h2>
+
+            </div>
+
+
+            <div class="player-box">
+
+                <div class="album-art">
+                    <img src="images/default.jpg" alt="Album Cover">
+                </div>
+
+
+                <div class="player-info">
+
+                    <p id="current-generation">
+                        SELECT A GENERATION
+                    </p>
+
+                    <h3 id="song-title">
+                        No song selected
+                    </h3>
+
+                    <p id="artist-name">
+                        Choose your vibe to begin
+                    </p>
+
+
+                    <!-- PROGRESS BAR -->
+                    <div class="progress-container">
+
+                        <span id="current-time">0:00</span>
+
+                        <input
+                            type="range"
+                            id="progress-bar"
+                            value="0"
+                            min="0"
+                            max="100"
+                        >
+
+                        <span id="duration">0:00</span>
+
+                    </div>
+
+
+                    <!-- PLAYER CONTROLS -->
+                    <div class="player-controls">
+
+                        <button id="prev-btn">⏮</button>
+
+                        <button id="play-btn">▶</button>
+
+                        <button id="next-btn">⏭</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="volume-control">
+    <span>🔊</span>
+    <input type="range" id="volume-bar" min="0" max="100" value="100">
+</div>
+    </main>
+
+</body>
+</html>
